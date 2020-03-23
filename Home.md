@@ -4,4 +4,6 @@ Welcome to the ProyectoHuertas wiki!
 
 [Manual del tomate](https://inta.gob.ar/sites/default/files/inta_-_guia_para_la_identificacion_de_enfermedades_de_tomate_en_invernadero.pdf)
 
-[Listado de agroquímicos autorizados por SENASA](http://www.senasa.gob.ar/normativas/resolucion-934-2010-senasa-servicio-nacional-de-sanidad-y-calidad-agroalimentaria)
+Listado de agroquímicos autorizados por SENASA - [RESOLUCIÓN-934-2010-SENASA](http://www.senasa.gob.ar/normativas/resolucion-934-2010-senasa-servicio-nacional-de-sanidad-y-calidad-agroalimentaria)
+
+Autorización excepcional para cultivos menores - [RESOLUCIÓN-608-2012-SENASA](http://www.senasa.gob.ar/resolucion-6082012)
