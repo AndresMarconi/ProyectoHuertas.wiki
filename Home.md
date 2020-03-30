@@ -10,3 +10,7 @@ Autorización excepcional para cultivos menores - [RESOLUCIÓN-608-2012-SENASA](
 
 Algunos productos a cargar:
 * Mospilan: Acetamiprid
+* [Confidor](https://www.agrofy.com.ar/insecticida-confidorr-70.html): Imidacloprid
+
+Sitios interesantes
+* [Agrobase](https://agrobaseapp.com/argentina)
