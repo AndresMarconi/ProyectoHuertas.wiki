@@ -14,3 +14,7 @@ Algunos productos a cargar:
 
 Sitios interesantes
 * [Agrobase](https://agrobaseapp.com/argentina)
+
+# Interpretación de los datos importados desde SENASA
+* Dado un principio activo, si existe un único registro con columnas vacías para cultivo y residuo, se lo interpreta como EXENTO para todo cultivo (tal es el caso del "aceite de soja", entre otros). 
+* Dado un principio activo, si existe algún registro específico a un cultivo, no se tomará como exento aun si existe un registro con columnas vacías para cultivo y residuo (tal es el caso del "captan" o los "alcoholes grasos")
